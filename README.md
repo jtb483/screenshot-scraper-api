@@ -41,15 +41,7 @@ ScraperAPI本质是一个Web Scraping代理服务，你把目标URL通过它的A
 
 如果你的量级在每天几百到几万次请求之间，自建的运维成本（服务器、代理IP、反爬对抗）加起来往比直接用API贵。
 
-## ScraperAPI全套餐对比
 
-| 套餐 | API请求量 | 并发数 | 地理定位 | 价格 | 操作 |
-| ------ | -------- | ---------- | ------ | --- | --- |
-| 免费版 | 5,000次/月 | 5 | 支持 | $0 | [免费注册试用](https://www.scraperapi.com/?fp_ref=coupons) |
-| Hobby | 100,000次/月 | 10 | 支持 | $49/月 | [开通Hobby套餐](https://www.scraperapi.com/?fp_ref=coupons) |
-| Startup | 500,000次/月 | 支持 | $149/月 | [开通Startup套餐](https://www.scraperapi.com/?fp_ref=coupons) |   |
-| Business | 3,000,000次/月 | 100 | 支持 | $299/月 | [开通Business套餐](https://www.scraperapi.com/?fp_ref=coupons) |
-| Enterprise | 自定义 | 自定义 | 支持 | 联系销售 | [咨询企业方案](https://www.scraperapi.com/?fp_ref=coupons) |
 
 注意：开启 `render=true`（截图抓取必须开启）时，每次请求消耗10个API credits而不是1个。所以如果你主要用来做截图，实际可用次数要除以10来算。Hobby套餐实际能截图10,000次，Startup能截50,000次，以此类推。
 
